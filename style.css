@@ -1,0 +1,63 @@
+/* Calculator frame */
+#container {
+    width: 230px;
+    padding: 10px;
+    border: 3px solid darkblue;
+    margin: 40px auto;
+    background: #f9f9f9;
+    border-radius: 6px;
+    box-shadow: 0 0 5px #888;
+}
+
+/* Display */
+#display {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 10px;
+    border: 1px solid #000;
+    text-align: right;
+    padding: 10px;
+    font-size: 22px;
+    background: white;
+    box-sizing: border-box;
+}
+
+/* Button grid */
+#buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 6px;
+}
+
+/* Buttons */
+.t1 {
+    height: 45px;
+    border: 1px solid black;
+    background: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Hover effect */
+.t1:hover {
+    background: #dcdcdc;
+}
+
+/* Push-down effect */
+.t1:active {
+    background: #bbb;
+}
+
+/* Make display box thicker */
+.t4 {
+    border: 1px solid black;
+}
+
+.paragraph {
+    margin-top: -165px;
+    font-weight: bold;
+}
