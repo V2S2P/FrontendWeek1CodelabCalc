@@ -11,11 +11,20 @@ window.addEventListener("load", function() {
         // This is called Event delegation pattern, we listen on the parent and inspect the target.
         const clicked = event.target;
 
-        // Check if the clicked element has the "t1" class. We filter out clicks that don't hit buttons.
-        if (clicked.classList.contains("t1")) {
-            // Append the text content of the clicked button (like 7 or +) to the display.
-            // Repeated clicks accumulate.
-            display.innerText += clicked.innerText;
+        // Only react to calculator buttons
+        if (!clicked.classList.contains("t1")) return;
+
+        // If "=" is clicked → evaluate expression
+        if (clicked.id === "calculate") {
+            try {
+                display.innerText = eval(display.innerText);
+            } catch {
+                display.innerText = "Error";
+            }
+            return;
         }
+
+        // Otherwise append text of button (number or operator)
+        display.innerText += clicked.innerText;
     });
 });
